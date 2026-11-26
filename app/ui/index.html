@@ -1118,7 +1118,8 @@ VIEWS.salvage = () => {
   return '<div class="cols"><div class="card"><div class="no">Mode</div>' +
     seg("salvage", "mode", [["celebi", "Celebi · BBDS reconcile"], ["eco", "Ecoswap · phone pricing"]]) +
     '<div class="no">' + (cel ? "BBDS file (sheet BBDS)" : "Phone list (sheet DT)") + '</div>' + field("salvage", "file", ".xlsx,.xlsm,.xls", false) +
-    '<div class="hint">' + (cel ? "The monthly reconciliation file from Celebi." : "Sheet DT: Model, IMEI, Sum Insured, Giá KH mua, GSC phân loại, purchase date, GS sent date.") + '</div>' +
+    '<div class="hint">' + (cel ? "The monthly reconciliation file from Celebi." : "Sheet DT: Model, IMEI, Sum Insured, Giá KH mua, GSC phân loại, purchase date, GS sent date.") + ' ' +
+    tmplLink(cel ? "celebi" : "eco", "Template & column guide") + '</div>' +
     (ENV && !ENV.rates ? '<div class="note bad">rate_source.xlsm is missing in app\\data.</div>' : "") +
     '<div class="act"><button class="btn pri" ' + (ready("salvage", "file") && !(JOBS.salvage && JOBS.salvage.state === "running") ? "" : "disabled") +
     ' onclick="run(\'salvage\',{mode:S.salvage.mode,file:ids(\'salvage\',\'file\')[0]},S.salvage.mode===\'eco\'?\'Ecoswap vs Celebi pricing\':\'Celebi reconcile\')">' +

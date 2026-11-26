@@ -14,6 +14,8 @@ GCN_TPL     = os.path.join(DATA, "gcnbh_templates")
 PIAS_TPL    = os.path.join(DATA, "Pias_Template.xlsx")
 TEMPLATES   = {"claim": os.path.join(DATA, "Claim_Input_Template.xlsx"),
                "invoice": os.path.join(DATA, "Invoice_Input_Template.xlsx"),
+               "celebi": os.path.join(DATA, "Celebi_Input_Template.xlsx"),
+               "eco": os.path.join(DATA, "Ecoswap_Input_Template.xlsx"),
                "rules": RULES}
 AUTH        = os.path.join(DUMP, "fabric_auth_record.json")
 ODBC        = "ODBC Driver 18 for SQL Server"
