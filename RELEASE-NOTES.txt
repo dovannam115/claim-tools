@@ -1,3 +1,6 @@
+v1.2 (26/11/2026)
+- Check Salvage: a BBDS group with neither a Nhóm Hàng nor a Loại thiết bị column no longer stops the run with "Row or column values must be at least 1". Those devices count as Loại 3. Results for normal BBDS files do not change.
+
 v1.1 (26/11/2026)
 - Check Salvage: new "Template & column guide" link under the file box, like Map Claim. In Celebi mode it gives a sample BBDS file, in Ecoswap mode a sample phone list (sheet DT). Each has a Guide sheet that lists the columns the tool reads, which ones are required and what is lost when one is missing.
 

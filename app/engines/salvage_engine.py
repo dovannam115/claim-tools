@@ -715,7 +715,9 @@ def import_bbds(path):
             if str(imv).strip() != "" and _isnum(sttv):
                 model = cell(rr, cKieu)
                 key = norm_imei(imei_text(imv))
-                loai = parse_loai(strip_accents(cell(rr, cLoai))) if cLoai > 0 else parse_loai(strip_accents(cell(rr, cNhom)))
+                # Loai tu cot Loai thiet bi, khong co thi tu Nhom Hang; thieu ca hai -> "" (compute_row tinh Loai 3)
+                cL = cLoai if cLoai > 0 else cNhom
+                loai = parse_loai(strip_accents(cell(rr, cL))) if cL > 0 else ""
                 devices.append(dict(stt=sttv, model=str(model), imei=imei_text(imv),
                                     nhomHang=cell(rr, cNhom) if cNhom > 0 else "",
                                     tinhtrang=cell(rr, cTinh) if cTinh > 0 else "",

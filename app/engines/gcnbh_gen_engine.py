@@ -2,7 +2,7 @@
 """Sinh GIAY CHUNG NHAN BAO HIEM (ban goc) va SUA DOI BO SUNG (SDBS) tu mot file
 Excel xuat tu PIAS - moi dong mot giay - bang cach dien vao cac file mau Word.
 
-Ruot lay tu tool .bat Documents\\GCNBH-TBHH (ban do ngung phat cho user tu
+Ruot lay tu tool .bat Documents\\2026-08\\10. GCNBH-TBHH (ban do ngung phat cho user tu
 22/08/2026, web nay la ban duy nhat). Khac ban .bat:
   - bo hop thoai chon file + thanh tien trinh console, thay bang callback cho
     Streamlit;
@@ -14,7 +14,7 @@ Mau Word de o gcnbh_templates\\ canh file nay:
     GCNBH_<MA SP>_Template.docx   ->  ban goc cua san pham do
     file nao ten co chu SDBS      ->  mau sua doi bo sung (dung chung moi sp)
 Them san pham moi = tha them mot mau vao thu muc do, KHONG phai sua code. Mau
-moi lay tu mot giay that thi chay Documents\\GCNBH-TBHH\\tool\\make_template.py
+moi lay tu mot giay that thi chay Documents\\2026-08\\10. GCNBH-TBHH\\tool\\make_template.py
 de doi cac cho boi vang thanh cho danh dau [..].
 
 Ghi chu ve du lieu:
